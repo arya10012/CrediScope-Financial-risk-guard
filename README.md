@@ -1,4 +1,4 @@
-# RiskLens – Credit Default Predictor 💳📊
+# CrediScope-Financial-risk-guard 💳📊
 
 A full-stack **Machine Learning–powered credit default risk prediction platform** built with:
 
@@ -124,7 +124,7 @@ static/feature_importance.png
 ## 🗂 Project Structure
 
 ```
-RiskLens – Credit Default Predictor
+CrediScope-Financial-risk-guard
 │
 ├── app.py
 ├── train_model.py
